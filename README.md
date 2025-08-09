@@ -1,0 +1,2 @@
+# kurumi-bot
+bot saya
